@@ -17,5 +17,5 @@ jobs:
       - run: gradle build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          name: EcoWild-jar
+          name: EcoWild+-jar
           path: build/libs/EcoWild.jar
