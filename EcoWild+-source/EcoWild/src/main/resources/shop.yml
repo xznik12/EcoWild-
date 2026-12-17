@@ -1,0 +1,165 @@
+# 시스템 상점 가격표 (단위: 원)
+# buy  = 플레이어가 살 때 가격 (-1 이면 구매 불가)
+# sell = 플레이어가 팔 때 가격 (-1 이면 판매 불가)
+# limit = 1인 하루 판매 한도(개). 생략 시 config.yml 의 기본값, -1 = 무제한
+# page / slot = 배치 위치(page 는 1부터, slot 은 0~44). 생략하면 자동 배치
+# 설계 원칙: 판매가는 구매가의 약 20~30% / 자동화 쉬운 품목은 판매가를 낮추고 일일 한도를 둠 /
+#            희귀 품목(네더라이트, 네더의 별 등)은 구매 불가, 판매만 가능(한도 소량)
+categories:
+  minerals:
+    name: "광물 및 자원"
+    icon: IRON_INGOT
+    items:
+      COAL: {buy: 40, sell: 10, limit: 256}
+      CHARCOAL: {buy: 40, sell: 8, limit: 128}
+      RAW_COPPER: {buy: 25, sell: 6, limit: 256}
+      COPPER_INGOT: {buy: 35, sell: 9, limit: 256}
+      RAW_IRON: {buy: 60, sell: 15, limit: 192}
+      IRON_INGOT: {buy: 90, sell: 25, limit: 192}
+      RAW_GOLD: {buy: 150, sell: 40, limit: 128}
+      GOLD_INGOT: {buy: 220, sell: 60, limit: 128}
+      REDSTONE: {buy: 50, sell: 12, limit: 256}
+      LAPIS_LAZULI: {buy: 60, sell: 15, limit: 256}
+      QUARTZ: {buy: 80, sell: 20, limit: 128}
+      GLOWSTONE_DUST: {buy: 30, sell: 8, limit: 128}
+      AMETHYST_SHARD: {buy: 100, sell: 25, limit: 64}
+      OBSIDIAN: {buy: 150, sell: 30, limit: 64}
+      DIAMOND: {buy: 1200, sell: 300, limit: 32}
+      EMERALD: {buy: 900, sell: 220, limit: 32}
+      ANCIENT_DEBRIS: {buy: -1, sell: 1200, limit: 8}
+      NETHERITE_SCRAP: {buy: -1, sell: 1500, limit: 8}
+      NETHERITE_INGOT: {buy: -1, sell: 7000, limit: 4}
+  building:
+    name: "건축 블록"
+    icon: BRICKS
+    items:
+      DIRT: {buy: 4, sell: 1, limit: 1024}
+      COARSE_DIRT: {buy: 5, sell: 1, limit: 512}
+      COBBLESTONE: {buy: 6, sell: 1, limit: 1024}
+      STONE: {buy: 8, sell: 2, limit: 1024}
+      STONE_BRICKS: {buy: 12, sell: 3, limit: 512}
+      SMOOTH_STONE: {buy: 12, sell: 3, limit: 512}
+      ANDESITE: {buy: 6, sell: 1, limit: 512}
+      DIORITE: {buy: 6, sell: 1, limit: 512}
+      GRANITE: {buy: 6, sell: 1, limit: 512}
+      COBBLED_DEEPSLATE: {buy: 8, sell: 2, limit: 512}
+      DEEPSLATE: {buy: 10, sell: 2, limit: 512}
+      GRAVEL: {buy: 6, sell: 1, limit: 512}
+      SAND: {buy: 8, sell: 2, limit: 512}
+      SANDSTONE: {buy: 12, sell: 3, limit: 256}
+      GLASS: {buy: 12, sell: 3, limit: 256}
+      CLAY_BALL: {buy: 15, sell: 4, limit: 256}
+      BRICKS: {buy: 40, sell: 10, limit: 128}
+      TERRACOTTA: {buy: 20, sell: 5, limit: 256}
+      OAK_LOG: {buy: 20, sell: 3, limit: 512}
+      SPRUCE_LOG: {buy: 20, sell: 3, limit: 512}
+      BIRCH_LOG: {buy: 20, sell: 3, limit: 512}
+      JUNGLE_LOG: {buy: 24, sell: 4, limit: 256}
+      ACACIA_LOG: {buy: 22, sell: 3, limit: 256}
+      DARK_OAK_LOG: {buy: 22, sell: 3, limit: 256}
+      CHERRY_LOG: {buy: 24, sell: 4, limit: 256}
+      MANGROVE_LOG: {buy: 24, sell: 4, limit: 256}
+      OAK_PLANKS: {buy: 6, sell: 1, limit: 512}
+      NETHERRACK: {buy: 3, sell: 1, limit: 512}
+      BLACKSTONE: {buy: 10, sell: 2, limit: 256}
+      END_STONE: {buy: 40, sell: 8, limit: 128}
+      PRISMARINE: {buy: 60, sell: 15, limit: 128}
+      WHITE_WOOL: {buy: 25, sell: 5, limit: 128}
+      QUARTZ_BLOCK: {buy: 300, sell: 70, limit: 32}
+  food:
+    name: "농작물 및 음식"
+    icon: WHEAT
+    items:
+      WHEAT: {buy: 12, sell: 3, limit: 256}
+      CARROT: {buy: 10, sell: 2, limit: 256}
+      POTATO: {buy: 10, sell: 2, limit: 256}
+      BEETROOT: {buy: 10, sell: 2, limit: 256}
+      SUGAR_CANE: {buy: 10, sell: 2, limit: 256}
+      MELON_SLICE: {buy: 5, sell: 1, limit: 512}
+      PUMPKIN: {buy: 20, sell: 4, limit: 128}
+      SWEET_BERRIES: {buy: 12, sell: 3, limit: 128}
+      COCOA_BEANS: {buy: 20, sell: 5, limit: 128}
+      DRIED_KELP: {buy: 8, sell: 2, limit: 256}
+      BREAD: {buy: 40, sell: 10, limit: 128}
+      BAKED_POTATO: {buy: 25, sell: 6, limit: 128}
+      COOKIE: {buy: 15, sell: 3, limit: 256}
+      PUMPKIN_PIE: {buy: 80, sell: 20, limit: 64}
+      BEEF: {buy: 25, sell: 5, limit: 128}
+      PORKCHOP: {buy: 25, sell: 5, limit: 128}
+      CHICKEN: {buy: 18, sell: 4, limit: 128}
+      MUTTON: {buy: 22, sell: 5, limit: 128}
+      COOKED_BEEF: {buy: 60, sell: 14, limit: 128}
+      COOKED_PORKCHOP: {buy: 60, sell: 14, limit: 128}
+      COOKED_CHICKEN: {buy: 40, sell: 9, limit: 128}
+      COOKED_MUTTON: {buy: 50, sell: 12, limit: 128}
+      COOKED_SALMON: {buy: 45, sell: 11, limit: 128}
+      COOKED_COD: {buy: 40, sell: 9, limit: 128}
+      HONEY_BOTTLE: {buy: 120, sell: 30, limit: 32}
+      GOLDEN_CARROT: {buy: 150, sell: 35, limit: 32}
+      GOLDEN_APPLE: {buy: 1500, sell: 350, limit: 8}
+  monster:
+    name: "몬스터 드롭 아이템"
+    icon: ROTTEN_FLESH
+    items:
+      ROTTEN_FLESH: {buy: 8, sell: 1, limit: 256}
+      BONE: {buy: 15, sell: 3, limit: 256}
+      STRING: {buy: 20, sell: 4, limit: 256}
+      SPIDER_EYE: {buy: 25, sell: 5, limit: 128}
+      ARROW: {buy: 8, sell: 1, limit: 256}
+      GUNPOWDER: {buy: 40, sell: 8, limit: 128}
+      SLIME_BALL: {buy: 50, sell: 10, limit: 128}
+      LEATHER: {buy: 30, sell: 6, limit: 128}
+      FEATHER: {buy: 10, sell: 2, limit: 256}
+      INK_SAC: {buy: 20, sell: 4, limit: 128}
+      GLOW_INK_SAC: {buy: 80, sell: 18, limit: 64}
+      PRISMARINE_SHARD: {buy: 40, sell: 9, limit: 128}
+      PRISMARINE_CRYSTALS: {buy: 60, sell: 14, limit: 128}
+      MAGMA_CREAM: {buy: 80, sell: 18, limit: 64}
+      PHANTOM_MEMBRANE: {buy: 120, sell: 28, limit: 64}
+      ENDER_PEARL: {buy: 200, sell: 45, limit: 32}
+      BLAZE_ROD: {buy: 180, sell: 40, limit: 32}
+      BREEZE_ROD: {buy: 150, sell: 35, limit: 32}
+      GHAST_TEAR: {buy: 600, sell: 140, limit: 16}
+      TURTLE_SCUTE: {buy: 150, sell: 35, limit: 32}
+      SHULKER_SHELL: {buy: -1, sell: 400, limit: 16}
+      WITHER_SKELETON_SKULL: {buy: -1, sell: 1500, limit: 4}
+      TOTEM_OF_UNDYING: {buy: -1, sell: 2500, limit: 4}
+      NETHER_STAR: {buy: -1, sell: 10000, limit: 2}
+  farming:
+    name: "농사 및 재료"
+    icon: WHEAT_SEEDS
+    items:
+      WHEAT_SEEDS: {buy: 4, sell: 1, limit: 256}
+      BEETROOT_SEEDS: {buy: 4, sell: 1, limit: 256}
+      MELON_SEEDS: {buy: 8, sell: 1, limit: 128}
+      PUMPKIN_SEEDS: {buy: 8, sell: 1, limit: 128}
+      BONE_MEAL: {buy: 25, sell: 5, limit: 256}
+      OAK_SAPLING: {buy: 20, sell: 3, limit: 128}
+      SPRUCE_SAPLING: {buy: 20, sell: 3, limit: 128}
+      BIRCH_SAPLING: {buy: 20, sell: 3, limit: 128}
+      JUNGLE_SAPLING: {buy: 25, sell: 4, limit: 128}
+      ACACIA_SAPLING: {buy: 25, sell: 4, limit: 128}
+      DARK_OAK_SAPLING: {buy: 25, sell: 4, limit: 128}
+      CHERRY_SAPLING: {buy: 30, sell: 5, limit: 128}
+      HAY_BLOCK: {buy: 100, sell: 22, limit: 64}
+      BUCKET: {buy: 270, sell: 60, limit: 32}
+      SHEARS: {buy: 200, sell: 40, limit: 16}
+      STICK: {buy: 3, sell: 1, limit: 512}
+      FLINT: {buy: 10, sell: 2, limit: 256}
+  misc:
+    name: "기타 아이템"
+    icon: CHEST
+    items:
+      TORCH: {buy: 12, sell: 2, limit: 256}
+      CHEST: {buy: 60, sell: 8, limit: 64}
+      CRAFTING_TABLE: {buy: 30, sell: 4, limit: 64}
+      FURNACE: {buy: 60, sell: 8, limit: 64}
+      PAPER: {buy: 20, sell: 2, limit: 256}
+      BOOK: {buy: 120, sell: 15, limit: 64}
+      COMPASS: {buy: 450, sell: 60, limit: 16}
+      CLOCK: {buy: 700, sell: 90, limit: 16}
+      LEAD: {buy: 150, sell: -1}
+      NAME_TAG: {buy: 800, sell: -1}
+      SADDLE: {buy: 1500, sell: -1}
+      FLINT_AND_STEEL: {buy: 150, sell: 30, limit: 16}
+      ENDER_EYE: {buy: 400, sell: 90, limit: 16}

@@ -1,0 +1,52 @@
+# EcoWild 기본 설정
+timezone: Asia/Seoul
+
+economy:
+  starting-balance: 5000      # 처음 접속 시 지급 금액
+  pay-confirm: true           # 송금 전 확인 단계
+  pay-confirm-seconds: 30
+
+notes:
+  min-amount: 100
+  max-amount: 100000000
+  remove-invalid-notes: true  # 위조/사용된 지폐 발견 시 인벤토리에서 제거
+
+shop:
+  default-daily-limit: 256    # 아이템별 1인 하루 판매 한도(개). shop.yml 에서 개별 지정 가능, -1 = 무제한
+  max-price: 1000000000       # 관리자가 설정할 수 있는 최대 가격
+  max-sell-ratio: 0.6         # 판매가는 구매가의 이 비율을 넘을 수 없음
+
+auction:
+  fee-percent: 5.0            # 판매 수수료(%) - 판매자가 받는 금액에서 차감, 경제에서 소각
+  min-price: 1
+  max-price: 1000000000
+  max-listings-per-player: 20
+  duration-hours: 72          # 등록 유지 시간. 만료되면 아이템이 판매자 보관함(/수령)으로 반환
+  banned-materials: [BEDROCK, BARRIER, COMMAND_BLOCK, CHAIN_COMMAND_BLOCK, REPEATING_COMMAND_BLOCK, STRUCTURE_BLOCK, JIGSAW, SPAWNER, DEBUG_STICK, KNOWLEDGE_BOOK]
+
+gui:
+  filler-material: GRAY_STAINED_GLASS_PANE   # 빈 칸 장식. AIR 로 설정하면 비움
+  click-cooldown-ms: 250
+  titles:                                    # GUI 제목 (& 색상 코드 사용 가능)
+    shop: "&8[ &6상점 &8]"
+    buy: "&8[ &a구매 &8]"
+    sell: "&8[ &c판매 &8]"
+    sellall: "&8[ &6모두 판매 &8]"
+    auction: "&8[ &6경매장 &8]"
+    auctionsell: "&8[ &6경매 등록 &8]"
+    land: "&8[ &6토지 &8]"
+    landmanage: "&8[ &6땅 관리 &8]"
+    shopadmin: "&8[ &c상점 관리 &8]"
+    price: "&8[ &6가격 수정 &8]"
+    additem: "&8[ &6물품 등록 &8]"
+    category: "&8[ &6카테고리 관리 &8]"
+
+home:
+  max-homes: 1                # 플레이어당 홈 개수 (오버월드에서만 설정 가능)
+
+tpa:
+  expire-seconds: 60          # 요청 만료 시간
+  wait-seconds: 3             # 수락 후 정지 대기 시간
+
+top:
+  cooldown-seconds: 3

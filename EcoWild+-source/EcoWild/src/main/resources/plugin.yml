@@ -1,0 +1,128 @@
+name: EcoWild
+version: ${version}
+main: kr.ecowild.EcoWild
+api-version: '26.1'
+description: 경제 / 상점 / 경매장 / 지폐 / 토지 통합 플러그인
+libraries:
+  - org.xerial:sqlite-jdbc:3.46.1.3
+commands:
+  money:
+    aliases: [돈]
+    description: 내 잔액 확인
+  moneyof:
+    aliases: [돈확인]
+    description: 다른 플레이어 잔액 확인
+  pay:
+    aliases: [송금]
+    description: 송금
+  givemoney:
+    aliases: [돈지급]
+    description: 관리자 돈 지급
+    permission: ecowild.admin.money
+  takemoney:
+    aliases: [돈차감]
+    description: 관리자 돈 차감
+    permission: ecowild.admin.money
+  baltop:
+    aliases: [부자]
+    description: 부자 순위
+  note:
+    aliases: [지폐]
+    description: 지폐 발행
+  shop:
+    aliases: [상점]
+    description: 상점 열기
+  shopadmin:
+    aliases: [상점관리]
+    description: 상점 관리 GUI
+  ah:
+    aliases: [경매장]
+    description: 경매장
+  ahsell:
+    aliases: [경매장등록]
+    description: 손에 든 아이템 경매장 등록
+  ahadmin:
+    aliases: [경매관리]
+    description: 경매장 관리
+    permission: ecowild.admin.auction
+  land:
+    aliases: [땅]
+    description: 토지
+  landadmin:
+    aliases: [땅관리]
+    description: 토지 관리
+  noteadmin:
+    aliases: [지폐관리]
+    description: 지폐 관리
+    permission: ecowild.admin.note
+  ecoadmin:
+    aliases: [경제]
+    description: 경제 관리
+    permission: ecowild.admin.economy
+  claimmail:
+    aliases: [수령]
+    description: 보관함 아이템 수령
+  home:
+    aliases: [홈]
+    description: 홈 설정/이동/삭제/정보
+  top:
+    description: 안전한 지상으로 이동
+  tpa:
+    description: 순간이동 요청
+  tpaccept:
+    description: 순간이동 요청 수락
+  tpdeny:
+    description: 순간이동 요청 거절
+  tpacancel:
+    description: 순간이동 요청 취소
+  sellall:
+    aliases: [모두판매]
+    description: 모두 판매 GUI
+  nickset:
+    aliases: [닉네임설정]
+    description: 별칭 설정
+  nickdel:
+    aliases: [닉네임삭제]
+    description: 별칭 삭제
+  nicklist:
+    aliases: [닉네임목록]
+    description: 별칭 목록
+permissions:
+  ecowild.use:
+    default: true
+  ecowild.admin:
+    default: op
+    children:
+      ecowild.admin.money: true
+      ecowild.admin.shop: true
+      ecowild.admin.auction: true
+      ecowild.admin.land: true
+      ecowild.admin.note: true
+      ecowild.admin.economy: true
+      ecowild.shop.admin: true
+      ecowild.land.admin: true
+      ecowild.nickname.admin: true
+      ecowild.land.bypass: true
+      ecowild.land.unlimited: true
+  ecowild.admin.money:
+    default: op
+  ecowild.admin.shop:
+    default: op
+  ecowild.admin.auction:
+    default: op
+  ecowild.admin.land:
+    default: op
+  ecowild.admin.note:
+    default: op
+  ecowild.admin.economy:
+    default: op
+  ecowild.land.bypass:
+    default: op
+  ecowild.land.unlimited:
+    default: op
+  ecowild.shop.admin:
+    default: op
+  ecowild.land.admin:
+    default: op
+  ecowild.nickname.admin:
+    default: op

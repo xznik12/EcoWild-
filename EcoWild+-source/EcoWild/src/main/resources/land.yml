@@ -1,0 +1,15 @@
+# 토지 설정 (청크 단위, 1청크 = 16x16 블록, 높이 전체)
+price:
+  base: 10000        # 첫 번째 청크 가격
+  increment: 2500    # 보유 청크 1개당 추가되는 가격
+  max: 100000        # 청크 1개 최대 가격
+limits:
+  max-chunks-per-player: 30
+sell-refund-percent: 50     # /땅 판매 시 구매가의 몇 %를 돌려받는지
+protect-unclaimed: false    # true 면 주인 없는 땅에서도 건축/상호작용 금지 (관리자 제외)
+disabled-worlds: [world_nether, world_the_end]   # 구매 불가 월드
+protection:
+  explosions: true          # 소유 토지 내 폭발로 인한 블록 파괴 방지
+  fire: true                # 소유 토지 내 불 번짐/연소 방지
+border:
+  duration-seconds: 60
